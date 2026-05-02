@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hanna Shoes - Design Artesanal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Hanna Shoes 👠</h1>
+        <p>Coleção Autoral & Handmade</p>
+        
+        <div class="controls">
+            <input type="text" id="search" placeholder="Buscar modelo...">
+            <select id="category"></select>
+            <button id="btnRender">Renderizar Todos</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Onde os cards serão criados pelo JS -->
+        <div id="product-list" class="grid-container"></div>
+        
+        <hr>
+
+        <!-- Área de detalhes do produto -->
+        <div id="product-details" class="details-box">
+            <h3>Detalhes do Calçado</h3>
+            <div id="details-content">
+                <p>Clique em "Ver detalhes" para saber mais sobre o produto.</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
